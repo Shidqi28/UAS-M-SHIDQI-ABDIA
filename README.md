@@ -241,7 +241,7 @@ routes/
 
 ## 🔗 Link Repository
 
-> 📎 [https://github.com/username/aplikasi-perpustakaan](https://github.com/username/aplikasi-perpustakaan)
+> 📎https://github.com/Shidqi28/UAS-M-SHIDQI-ABDIA.git
 
 ---
 
